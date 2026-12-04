@@ -1,0 +1,7 @@
+/build*/
+/out/
+/bin/
+/data/
+/third_party/
+/.qtcreator/
+/CMakeLists.txt.user*
